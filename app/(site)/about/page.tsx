@@ -32,12 +32,12 @@ export default function AboutPage() {
               Right now, we are a free insights platform publishing data-driven analysis every day. Our roadmap leads to a full software platform where you can track suburbs, compare markets, run portfolio scenarios, and get alerts when conditions change.
             </p>
 
-            <h2>What "data-driven" means to us</h2>
+            <h2>What &ldquo;data-driven&rdquo; means to us</h2>
             <ul>
               <li>Every claim is backed by a number or a methodology reference</li>
-              <li>We use probability language — "likely", "tends to", "historically correlated" — not certainty</li>
+              <li>We use probability language — &ldquo;likely&rdquo;, &ldquo;tends to&rdquo;, &ldquo;historically correlated&rdquo; — not certainty</li>
               <li>We publish our methodology and explain how scores are computed</li>
-              <li>We include a "how we measured this" block wherever metrics are shown</li>
+              <li>We include a &ldquo;how we measured this&rdquo; block wherever metrics are shown</li>
               <li>We never tell you what to buy — we give you the framework to decide</li>
             </ul>
 

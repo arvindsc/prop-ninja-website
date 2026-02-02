@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { getPayloadClient } from '@/lib/payload'
 import { SuburbCard } from '@/components/SuburbCard'
@@ -59,9 +60,9 @@ export default async function StatePage({ params }: Props) {
       <div className="py-12 md:py-16">
         <div className="container-site">
           <nav className="mb-6 text-sm text-slate-500">
-            <a href="/" className="hover:text-emerald-600">Home</a>
+            <Link href="/" className="hover:text-emerald-600">Home</Link>
             <span className="mx-2">/</span>
-            <a href="/suburbs" className="hover:text-emerald-600">Suburbs</a>
+            <Link href="/suburbs" className="hover:text-emerald-600">Suburbs</Link>
             <span className="mx-2">/</span>
             <span className="text-slate-900">{stateFullName(stateUpper)}</span>
           </nav>

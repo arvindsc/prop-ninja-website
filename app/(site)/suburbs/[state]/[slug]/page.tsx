@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { getPayloadClient } from '@/lib/payload'
 import { generateSEO, generateBreadcrumbSchema } from '@/lib/seo'
@@ -91,11 +92,11 @@ export default async function SuburbDetailPage({ params }: Props) {
         <div className="container-site">
           {/* Breadcrumbs */}
           <nav className="mb-6 text-sm text-slate-500">
-            <a href="/" className="hover:text-emerald-600">Home</a>
+            <Link href="/" className="hover:text-emerald-600">Home</Link>
             <span className="mx-2">/</span>
-            <a href="/suburbs" className="hover:text-emerald-600">Suburbs</a>
+            <Link href="/suburbs" className="hover:text-emerald-600">Suburbs</Link>
             <span className="mx-2">/</span>
-            <a href={`/suburbs/${state}`} className="hover:text-emerald-600">{stateFullName(suburb.state)}</a>
+            <Link href={`/suburbs/${state}`} className="hover:text-emerald-600">{stateFullName(suburb.state)}</Link>
             <span className="mx-2">/</span>
             <span className="text-slate-900">{suburb.suburbName}</span>
           </nav>

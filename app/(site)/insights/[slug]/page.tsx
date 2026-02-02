@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { getPayloadClient } from '@/lib/payload'
 import { generateSEO, generateArticleSchema, generateBreadcrumbSchema } from '@/lib/seo'
@@ -95,15 +96,15 @@ export default async function PostPage({ params }: Props) {
           <div className="mx-auto max-w-3xl">
             {/* Breadcrumbs */}
             <nav className="mb-6 text-sm text-slate-500">
-              <a href="/" className="hover:text-emerald-600">Home</a>
+              <Link href="/" className="hover:text-emerald-600">Home</Link>
               <span className="mx-2">/</span>
-              <a href="/insights" className="hover:text-emerald-600">Insights</a>
+              <Link href="/insights" className="hover:text-emerald-600">Insights</Link>
               {category && (
                 <>
                   <span className="mx-2">/</span>
-                  <a href={`/insights?category=${category.slug}`} className="hover:text-emerald-600">
+                  <Link href={`/insights?category=${category.slug}`} className="hover:text-emerald-600">
                     {category.title}
-                  </a>
+                  </Link>
                 </>
               )}
             </nav>
@@ -151,13 +152,13 @@ export default async function PostPage({ params }: Props) {
             {tags.length > 0 && (
               <div className="mt-8 flex flex-wrap gap-2 border-t border-slate-200 pt-6">
                 {tags.map((tag: any) => (
-                  <a
+                  <Link
                     key={tag.id}
                     href={`/insights?tag=${tag.slug}`}
                     className="rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-600 transition-colors hover:bg-emerald-50 hover:text-emerald-700"
                   >
                     {tag.title}
-                  </a>
+                  </Link>
                 ))}
               </div>
             )}

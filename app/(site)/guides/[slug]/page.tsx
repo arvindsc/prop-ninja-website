@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { generateSEO } from '@/lib/seo'
 import { NewsletterCTA } from '@/components/NewsletterCTA'
@@ -219,9 +220,9 @@ export default async function GuidePage({ params }: Props) {
       <div className="container-site">
         <div className="mx-auto max-w-3xl">
           <nav className="mb-6 text-sm text-slate-500">
-            <a href="/" className="hover:text-emerald-600">Home</a>
+            <Link href="/" className="hover:text-emerald-600">Home</Link>
             <span className="mx-2">/</span>
-            <a href="/guides" className="hover:text-emerald-600">Guides</a>
+            <Link href="/guides" className="hover:text-emerald-600">Guides</Link>
             <span className="mx-2">/</span>
             <span className="text-slate-900">{guide.title}</span>
           </nav>
