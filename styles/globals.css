@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --ninja-dark: #0f172a;
+    --ninja-medium: #1e293b;
+    --ninja-light: #334155;
+    --ninja-accent: #10b981;
+    --ninja-warning: #f59e0b;
+    --ninja-danger: #ef4444;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-slate-900 antialiased;
+    font-feature-settings: 'rlig' 1, 'calt' 1;
+  }
+}
+
+@layer components {
+  .container-site {
+    @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .score-badge {
+    @apply inline-flex items-center justify-center rounded-full font-bold text-white;
+    @apply h-12 w-12 text-sm;
+  }
+
+  .score-badge--high {
+    @apply bg-emerald-500;
+  }
+
+  .score-badge--medium {
+    @apply bg-amber-500;
+  }
+
+  .score-badge--low {
+    @apply bg-red-500;
+  }
+
+  .metric-row {
+    @apply flex items-center justify-between border-b border-slate-100 py-3;
+  }
+
+  .metric-row:last-child {
+    @apply border-b-0;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-lg bg-emerald-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-emerald-700 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:ring-offset-2;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-lg border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-50 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:ring-offset-2;
+  }
+
+  .card {
+    @apply overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition-shadow hover:shadow-md;
+  }
+
+  .prose-ninja {
+    @apply prose prose-slate max-w-none;
+    @apply prose-headings:font-bold prose-headings:text-slate-900;
+    @apply prose-a:text-emerald-600 prose-a:no-underline hover:prose-a:underline;
+    @apply prose-img:rounded-lg;
+  }
+}

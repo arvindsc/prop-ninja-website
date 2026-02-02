@@ -1,0 +1,8 @@
+﻿Phase,Dependencies,Duration,Investment,Key Deliverables,Priority,Status,Timeline
+Phase 5: Launch & Growth,"Phase 3, Phase 4",Ongoing,"A$1,000-2,000/month","Public launch, User acquisition, Premium tier",P1 - High,Not Started,
+Phase 6: B2B Expansion,Phase 5,TBD,TBD,"Buyer agent tools, API access, White-label options",P2 - Medium,Not Started,
+Phase 0: Discovery & Planning,None,2-4 weeks,A$0-500,"Market research, User personas, MVP scope, Tech stack decision",P0 - Critical,In Progress,
+Phase 2: MVP Core Features,Phase 1,8-12 weeks,"A$1,000-2,000","Suburb profiles, Search, Comparison tool, Calculators",P0 - Critical,Not Started,
+Phase 3: AI Integration,Phase 2,4-6 weeks,"A$500-1,000","Conversational AI search, Smart recommendations",P1 - High,Not Started,
+Phase 4: Data Expansion,Phase 2,4-6 weeks,"A$2,000-3,000","VIC/QLD data, School data, Crime stats, Transport scores",P1 - High,Not Started,
+Phase 1: Data Foundation,Phase 0,4-6 weeks,"A$500-1,000","Database schema, G-NAF loaded, NSW sales data, ABS demographics",P0 - Critical,Not Started,

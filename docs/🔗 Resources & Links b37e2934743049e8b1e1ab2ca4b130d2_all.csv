@@ -1,0 +1,19 @@
+﻿Resource,Category,Cost,Notes,Priority,URL
+NSW Valuer General PSI,Data Source - Free,FREE,"Property sales 1990-current, weekly updates",Essential,https://valuation.property.nsw.gov.au/embed/propertySalesInformation
+ABS Data API,API,FREE,"Demographics, employment, housing - no API key needed",Essential,https://www.abs.gov.au/about/data-services/application-programming-interfaces-apis
+G-NAF (Geocoded National Address File),Data Source - Free,FREE,"15.4M Australian addresses with geocodes, quarterly updates",Essential,https://data.gov.au/data/dataset/geocoded-national-address-file-g-naf
+Domain Developer Portal,API,FREE (Innovation Tier),"Live listings, agencies, auctions, address validation",Essential,https://developer.domain.com.au
+MySchool Data,Data Source - Free,FREE,"NAPLAN scores, ICSEA, school profiles",Important,https://www.myschool.edu.au
+VIC Property Sales Report,Data Source - Free,FREE,"Quarterly reports, 10-year history by LGA/suburb",Essential,https://www.land.vic.gov.au/valuations/resources-and-reports/property-sales-statistics
+G-NAF (Geocoded National Address File),Data Source - Free,FREE,15.4M Australian addresses with geocodes,Essential,
+NSW Valuer General PSI,Data Source - Free,FREE,"Property sales 1990-current, weekly updates",Essential,
+VIC Property Sales Report,Data Source - Free,FREE,"Quarterly reports, 10-year history",Essential,
+ABS Data API,API,FREE,"Demographics, employment, housing - no API key needed",Essential,
+MySchool Data,Data Source - Free,FREE,"NAPLAN scores, ICSEA, school profiles",Important,
+NSW BOCSAR Crime Stats,Data Source - Free,FREE basic / A$500+ custom,"Crime rates by LGA, trend data",Important,
+Domain Developer Portal,API,FREE (Innovation Tier),"Live listings, agencies, auctions, address validation",Essential,
+Transport NSW Open Data,Data Source - Free,FREE,"GTFS real-time feeds, train/bus/ferry data",Important,
+http://Mappify.io Geocoding,API,"FREE 2,500/day then A$0.001/req","Built on G-NAF, geocoding + reverse geocoding",Important,
+Real Estate Investar Pro,Data Source - Paid,A$149/month,Includes CoreLogic RP Data nationwide - best value,Important,
+CoreLogic Enterprise API,Data Source - Paid,A$50K-500K/year,Full integration - defer until revenue supports,Nice to Have,
+Microburbs Subscription,Data Source - Paid,A$95/month,"Suburb forecasts, 10.3% market outperformance",Nice to Have,
